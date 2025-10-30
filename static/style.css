@@ -1,0 +1,201 @@
+/* =========================
+   ESTILO GENERAL
+========================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    margin: 0;
+    padding: 0;
+    color: #f5f6fa;
+    overflow-x: hidden;
+}
+
+h1, h2 {
+    animation: slideUp 1s ease forwards;
+}
+
+/* =========================
+   TITULOS PRINCIPALES
+========================= */
+.title-main {
+    text-align: center;
+    font-size: 2.8em;
+    color: #00f6ff;
+    text-shadow: 0 0 15px #00f6ff, 0 0 25px #00bfff;
+    margin: 40px 0 20px 0;
+    letter-spacing: 2px;
+    font-weight: bold;
+    animation: slideUp 1s ease forwards;
+}
+
+.title-sub {
+    text-align: center;
+    font-size: 2.2em;
+    color: #00f6ff;
+    text-shadow: 0 0 10px #00f6ff, 0 0 20px #00bfff;
+    margin: 30px 0 15px 0;
+    letter-spacing: 1px;
+    font-weight: bold;
+    animation: slideUp 1s ease forwards;
+}
+
+/* =========================
+   ENLACES CENTRADOS
+========================= */
+.center-link {
+    display: block;
+    text-align: center;
+    margin: 15px 0 30px 0;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #00f6ff;
+    text-decoration: none;
+    text-shadow: 0 0 5px #00f6ff;
+    transition: 0.3s;
+}
+
+.center-link:hover {
+    color: #00fff0;
+    text-shadow: 0 0 15px #00fff0, 0 0 25px #00bfff;
+}
+
+/* =========================
+   TARJETAS DEL INDEX
+========================= */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.card {
+    background-color: rgba(0,0,0,0.6);
+    padding: 25px 20px;
+    border-radius: 15px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 246, 255, 0.5);
+    transition: 0.3s;
+    animation: fadeIn 1s ease forwards;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 246, 255, 0.8);
+}
+
+.card-title {
+    font-size: 1.8em;
+    color: #00f6ff;
+    text-shadow: 0 0 8px #00f6ff, 0 0 15px #00bfff;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* =========================
+   ANIMACIONES
+========================= */
+@keyframes slideUp {
+    0% { opacity: 0; transform: translateY(50px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(30px);}
+    100% { opacity: 1; transform: translateY(0);}
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+form {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 246, 255, 0.4);
+    animation: fadeIn 1s ease forwards;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #00f6ff;
+    background-color: rgba(255,255,255,0.05);
+    color: #f5f6fa;
+    flex: 1 1 150px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #00fff0;
+    box-shadow: 0 0 8px #00fff0;
+    outline: none;
+}
+
+input[type="submit"] {
+    background-color: #00f6ff;
+    color: #0b0c10;
+    border: none;
+    cursor: pointer;
+    flex: 1 1 120px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+input[type="submit"]:hover {
+    background-color: #00fff0;
+    box-shadow: 0 0 15px #00fff0;
+}
+
+/* =========================
+   TABLAS
+========================= */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: rgba(0,0,0,0.7);
+    border-radius: 12px;
+    overflow: hidden;
+    animation: fadeIn 1.2s ease forwards;
+}
+
+th, td {
+    border: 1px solid #00f6ff;
+    padding: 12px;
+    text-align: center;
+    color: #f5f6fa;
+}
+
+th {
+    background-color: rgba(0,246,255,0.3);
+    text-shadow: 0 0 5px #00f6ff;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(255,255,255,0.05);
+}
+
+tr:hover {
+    background-color: rgba(0,246,255,0.2);
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media screen and (max-width: 768px) {
+    form { flex-direction: column; }
+    .cards-container { flex-direction: column; align-items: center; }
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestor de Pacientes</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Título principal -->
+    <h1 class="title-main">Bienvenido al Gestor de Pacientes</h1>
+
+    <!-- Tarjetas de secciones -->
+    <div class="cards-container">
+        <div class="card">
+            <h2 class="card-title">Pacientes</h2>
+            <a href="/pacientes" class="center-link">Ingresar</a>
+        </div>
+        <div class="card">
+            <h2 class="card-title">Médicos</h2>
+            <a href="/medicos" class="center-link">Ingresar</a>
+        </div>
+        <div class="card">
+            <h2 class="card-title">Consultas</h2>
+            <a href="/consultas" class="center-link">Ingresar</a>
+        </div>
+    </div>
+</body>
+</html>

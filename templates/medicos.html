@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Médicos</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Gestión de Médicos</h1>
+    <a href="/" class="center-link">Volver al Inicio</a>
+    <form method="POST">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="text" name="especialidad" placeholder="Especialidad" required>
+        <input type="submit" value="Agregar Médico">
+    </form>
+
+    <table>
+        <tr>
+            <th>ID</th><th>Nombre</th><th>Especialidad</th>
+        </tr>
+        {% for m in medicos %}
+        <tr>
+            <td>{{ m.id }}</td>
+            <td>{{ m.nombre }}</td>
+            <td>{{ m.especialidad }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
